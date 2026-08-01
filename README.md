@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Computer+Science+Student;Full+Stack+Developer;Building+Scalable+Web+Applications;Always+Learning&color=D4AF37&weight=600&font=Fira%20Code&center=true&width=450&height=50&duration=3500&pause=1000" alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com/?lines=Computers+%26+AI+Student;Building+an+AI+Agent;Exploring+LLMs+%26+Tool-Use;Always+Learning&color=D4AF37&weight=600&font=Fira%20Code&center=true&width=450&height=50&duration=3500&pause=1000" alt="Typing SVG">
 
 </div>
 
