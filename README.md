@@ -26,7 +26,7 @@ I'm a **Computers & AI Student** building intelligent systems, driven by how sof
   <a href="https://www.linkedin.com/in/mhmdbidda" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=4A90D9" />
   </a>
-  <a href="mailto:desouki.infosec@gmail.com">
+  <a href="mailto:mohamedbilalbidda@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-1A1A1A?style=for-the-badge&logo=gmail&logoColor=E05252" />
   </a>
   <a href="https://wa.me/201040166286" target="_blank">
