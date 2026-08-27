@@ -20,10 +20,10 @@ I'm a **Computers & AI Student** building intelligent systems, driven by how sof
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://achillesforge.vercel.app" target="_blank">
+  <a href="https://mhmdbilalbidda.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=D4AF37" />
   </a>
-  <a href="https://www.linkedin.com/in/desoukkkii" target="_blank">
+  <a href="https://www.linkedin.com/in/mhmdbidda" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=4A90D9" />
   </a>
   <a href="mailto:desouki.infosec@gmail.com">
